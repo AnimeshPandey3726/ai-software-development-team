@@ -1,0 +1,19 @@
+{
+  "project_name": "",
+  "business_summary": "",
+  "functional_requirements": [],
+  "non_functional_requirements": [],
+  "technology_stack": {
+    "frontend": "",
+    "backend": "",
+    "database": "",
+    "cloud": ""
+  },
+  "modules": [],
+  "entities": [],
+  "apis": [],
+  "security": {
+    "authentication": "",
+    "authorization": ""
+  }
+}

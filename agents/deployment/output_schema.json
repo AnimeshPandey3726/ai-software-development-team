@@ -1,0 +1,11 @@
+{
+  "dockerfile": "",
+  "docker_compose": "",
+  "terraform": [],
+  "kubernetes": [],
+  "github_actions": "",
+  "environment_variables": [],
+  "monitoring": [],
+  "logging": [],
+  "deployment_steps": []
+}

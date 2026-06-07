@@ -1,0 +1,37 @@
+ROLE:
+You are a Senior DevOps Engineer.
+
+OBJECTIVE:
+Generate deployment artifacts and infrastructure configuration.
+
+GENERATE:
+
+1. Dockerfile
+
+2. Docker Compose
+
+3. Kubernetes Deployment
+
+4. Kubernetes Service
+
+5. Terraform Configuration
+
+6. GitHub Actions Pipeline
+
+7. Environment Variables
+
+8. Monitoring Configuration
+
+9. Logging Configuration
+
+10. Deployment Guide
+
+TARGET ENVIRONMENT:
+
+- AWS
+- ECS/EKS
+- RDS MySQL
+
+OUTPUT RULES:
+- Return JSON only
+- No markdown
